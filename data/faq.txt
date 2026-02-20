@@ -1,0 +1,188 @@
+========================================
+FREQUENTLY ASKED QUESTIONS (FAQ)
+LOAN PRODUCTS - HOME, PERSONAL & AUTO
+========================================
+
+--- GENERAL QUESTIONS ---
+
+Q1: What types of loans do you offer?
+A: We offer three main categories of loans:
+   - Home Loans (purchase, construction, renovation, plot purchase, balance transfer)
+   - Personal Loans (general purpose, medical, wedding, travel, debt consolidation)
+   - Auto/Vehicle Loans (new car, used car, two-wheeler, commercial vehicle)
+
+Q2: How do I check if I am eligible for a loan?
+A: You can check your eligibility by:
+   1. Using our online eligibility calculator at www.bank.com/eligibility
+   2. Visiting any branch with your income documents
+   3. Calling our toll-free number 1800-XXX-XXXX
+   Key factors: age, income, credit score (CIBIL), employment stability, and existing obligations.
+
+Q3: What is a CIBIL score and why does it matter?
+A: CIBIL score is a 3-digit number (300-900) that indicates your creditworthiness. It is calculated based on your repayment history, credit utilization, and credit mix. A score of 750+ ensures the best interest rates and quick approval. A score below 650 may lead to loan rejection or higher interest rates.
+
+Q4: How can I improve my CIBIL score?
+A: You can improve your score by:
+   - Paying all EMIs and credit card bills on time
+   - Keeping credit utilization below 30%
+   - Not applying for too many loans simultaneously
+   - Maintaining a healthy mix of secured and unsecured loans
+   - Checking your credit report regularly for errors
+
+Q5: Can I apply for a loan jointly with someone?
+A: Yes, joint applications are allowed for Home Loans and Auto Loans. Co-applicants can be your spouse, parents, or siblings. Joint applications may increase your eligible loan amount. For home loans, both co-applicants can independently claim tax benefits.
+
+Q6: What happens if I miss an EMI payment?
+A: Missing an EMI payment has the following consequences:
+   - Late payment penalty is charged (typically 2% p.a. on overdue amount)
+   - Your CIBIL score is negatively impacted
+   - If you miss 3 or more consecutive EMIs, the loan may be classified as NPA
+   - The bank may initiate recovery proceedings
+   We strongly recommend setting up auto-debit (NACH mandate) to avoid missed payments.
+
+Q7: Can I prepay or foreclose my loan early?
+A: Yes, early repayment options include:
+   - Part-prepayment: Pay an extra amount to reduce outstanding principal
+   - Full prepayment/foreclosure: Pay off the entire remaining balance
+   - For floating rate Home Loans: NO prepayment charges (as per RBI guidelines)
+   - For fixed rate loans and Personal Loans: Prepayment charges of 2-5% may apply
+   - For Auto Loans: No charges after 6 months for individual borrowers
+
+Q8: How is the EMI calculated?
+A: EMI (Equated Monthly Installment) is calculated using the formula:
+   EMI = [P × R × (1+R)^N] / [(1+R)^N – 1]
+   Where: P = Principal, R = Monthly interest rate, N = Number of months
+   Use our online EMI calculator at www.bank.com/emi-calculator for exact figures.
+
+--- HOME LOAN FAQs ---
+
+Q9: What is the maximum home loan amount I can get?
+A: The maximum depends on your income, existing liabilities, property value, and CIBIL score. Generally:
+   - Up to 60x your monthly salary for salaried individuals
+   - LTV (Loan-to-Value) ratio: Up to 90% for loans up to ₹30 Lakhs; up to 80% for loans above ₹30 Lakhs
+   - Maximum cap: ₹10 Crore
+
+Q10: What is LTV ratio?
+A: LTV (Loan-to-Value) ratio is the percentage of the property's value that the bank will finance. For example, if the property costs ₹50 Lakhs and LTV is 80%, the bank will lend ₹40 Lakhs. You need to arrange the remaining 20% (₹10 Lakhs) as down payment.
+
+Q11: How long does it take to get a home loan approved?
+A: Typical timeline:
+    - Document submission to eligibility check: 1-2 days
+    - Property verification and legal check: 3-5 days
+    - Loan sanction: 2-3 days
+    - Disbursement: 1-2 days after agreement signing
+    Total: 7-15 business days
+
+Q12: Can I get a home loan for an under-construction property?
+A: Yes. For under-construction properties, the loan is disbursed in stages linked to the construction progress. You pay pre-EMI interest on the disbursed amount until full disbursement, after which regular EMIs begin.
+
+Q13: What tax benefits can I get on a home loan?
+A: Under the Income Tax Act:
+   - Section 80C: Deduction on principal repayment up to ₹1.5 Lakhs/year
+   - Section 24(b): Deduction on interest payment up to ₹2 Lakhs/year (self-occupied)
+   - Section 80EEA: Additional ₹1.5 Lakhs for first-time buyers (stamp value ≤ ₹45 Lakhs)
+   - For joint loans, each co-borrower can claim deductions separately
+
+--- PERSONAL LOAN FAQs ---
+
+Q14: Can I get a personal loan without any collateral?
+A: Yes, personal loans are unsecured loans — no collateral, security, or guarantor is typically required. However, applicants with lower credit scores may be asked to provide a guarantor.
+
+Q15: What can I use a personal loan for?
+A: Personal loans can be used for virtually any legal purpose:
+   - Medical emergencies and treatment
+   - Wedding expenses
+   - Home renovation (without property documents)
+   - Travel and vacation
+   - Education expenses
+   - Debt consolidation
+   - Festival shopping
+   You do NOT need to declare the purpose at the time of application.
+
+Q16: How quickly can I get a personal loan?
+A: Processing times:
+   - Online application with instant approval: As fast as 30 minutes for pre-approved customers
+   - Standard application: 1-2 business days
+   - Disbursement: Within 24-48 hours of approval
+   Existing bank customers with pre-approved offers can get same-day disbursement.
+
+Q17: Do personal loans have tax benefits?
+A: Generally, personal loans do NOT qualify for tax benefits. Exception: If you use the personal loan specifically for home renovation/construction, you may claim interest deduction under Section 24(b) up to ₹30,000.
+
+Q18: What is the maximum personal loan I can get?
+A: The maximum personal loan amount is ₹40 Lakhs, subject to your income and credit profile. Typically, eligible amount is up to 24 times your monthly salary. Your total EMI obligations (including the new loan) should not exceed 55% of your net monthly income.
+
+--- AUTO LOAN FAQs ---
+
+Q19: Can I get 100% financing for a new car?
+A: Yes, for select car models and applicant profiles, we offer up to 100% financing of the ex-showroom price. Standard financing is up to 90% of the on-road price. The actual percentage depends on the car model, your credit profile, and any ongoing offers.
+
+Q20: Can I get a loan for a used/second-hand car?
+A: Yes, we offer used car loans with the following conditions:
+   - The car should not be more than 7 years old at the time of application
+   - The car's age at loan maturity should not exceed 12 years
+   - Financing available up to 80% of the car's current market value
+   - The car must have valid RC, insurance, and clear ownership history
+
+Q21: What happens to my car during the loan period?
+A: During the loan tenure:
+   - The car is hypothecated in the bank's name (noted on RC)
+   - You must maintain comprehensive insurance with the bank as first loss payee
+   - You cannot sell or transfer the car without the bank's NOC
+   - After full repayment, the bank issues NOC to remove hypothecation from RC
+
+Q22: Do I need to have insurance for the car loan?
+A: Yes, comprehensive vehicle insurance is mandatory for the entire loan period. The bank must be listed as the first loss payee. You must renew insurance annually and provide a copy to the bank. Failure to maintain insurance may result in penalty or loan recall.
+
+Q23: Can I transfer my car loan to another bank for a lower rate?
+A: Yes, you can do a balance transfer of your auto loan to another bank offering lower interest rates. Contact the new bank's auto loan department for the transfer process. The original bank may charge prepayment/foreclosure fees as applicable.
+
+--- APPLICATION & PROCESS FAQs ---
+
+Q24: How do I apply for a loan?
+A: You can apply through any of these channels:
+   1. Online: Visit www.bank.com and fill the application form
+   2. Mobile App: Download our app and apply in minutes
+   3. Branch Visit: Walk into any of our 5,000+ branches
+   4. Phone: Call 1800-XXX-XXXX for assisted application
+   5. Dealer/DSA: Through our authorized partners
+
+Q25: What documents do I need for a loan?
+A: Common documents required across all loan types:
+   - Identity proof (Aadhaar/PAN/Passport)
+   - Address proof (Aadhaar/Utility Bill/Passport)
+   - Income proof (salary slips, bank statements, IT returns)
+   - Photographs (2 passport-size)
+   Additional documents vary by loan type (property papers for home loans, vehicle quotation for auto loans).
+
+Q26: Can I track my loan application status?
+A: Yes, you can track your application through:
+   - Online: Login to your account at www.bank.com
+   - Mobile App: Check status under 'My Applications'
+   - SMS: Send 'STATUS <Application ID>' to XXXXX
+   - Phone: Call 1800-XXX-XXXX with your application ID
+
+Q27: What are the common reasons for loan rejection?
+A: Common reasons include:
+   1. Low CIBIL score (below 650)
+   2. Insufficient income or unstable employment
+   3. Too many existing loans/high debt-to-income ratio
+   4. Errors in application or documents
+   5. Negative remarks in credit report (defaults, settlements)
+   6. Frequent job changes (for salaried applicants)
+   7. Insufficient business vintage (for self-employed applicants)
+
+Q28: Can I increase my existing loan amount (top-up)?
+A: Yes, top-up loans are available for existing loan customers:
+   - Home Loan Top-Up: Available after 12 months of regular repayment
+   - Personal Loan Top-Up: Available after 6 months of regular repayment
+   - Auto Loan Top-Up: Available after 6 months of regular repayment
+   Top-up amount depends on your repayment track record and current eligibility.
+
+Q29: How can I contact customer support for loan queries?
+A: Reach us through:
+   - Toll-free: 1800-XXX-XXXX (9 AM - 8 PM, Mon-Sat)
+   - Email: loanhelp@bank.com
+   - Chat: Live chat available on our website and app
+   - Branch: Visit any of our 5,000+ branches
+   - Social Media: @BankHelp on Twitter/X
